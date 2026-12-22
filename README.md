@@ -6,7 +6,9 @@
 
 ### [⬇ 下載最新版完整安裝包](https://github.com/LanCode0624/LegendOfMortal-Autoplay-Mod/releases/latest/download/LegendOfMortal-Autoplay-Mod.zip)
 
-下載後解壓縮，執行「活俠傳自動播放優化MOD安裝器.exe」。選擇遊戲資料夾後按「一鍵安裝 / 更新」。
+下載後解壓縮，開啟「活俠傳自動播放優化MOD」資料夾，執行裡面的「活俠傳自動播放優化MOD安裝器.exe」。選擇遊戲資料夾後按「一鍵安裝 / 更新」。
+
+使用 v13.0.1 或更舊版安裝器的玩家，請先重新下載本次完整安裝包並使用新版安裝器；舊版安裝器無法讀取新版壓縮包的線上更新檔案。
 
 GitHub 發布頁中的「Source code」是系統自動產生的原始碼快照，不是安裝包。
 
