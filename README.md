@@ -4,7 +4,7 @@
 
 ## 安裝及更新
 
-前往 [Releases](../../releases/latest) 下載最新的完整套件並解壓縮，執行「活俠傳自動播放優化MOD安裝器.exe」。選擇遊戲資料夾後按「一鍵安裝 / 更新」。
+前往 [Releases](https://github.com/LanCode0624/LegendOfMortal-Autoplay-Mod/releases/latest) 下載最新的完整套件並解壓縮，執行「活俠傳自動播放優化MOD安裝器.exe」。選擇遊戲資料夾後按「一鍵安裝 / 更新」。
 
 以後保留安裝器與套件，開啟安裝器即可檢查最新版本並一鍵更新，無需再手動下載。無法連線時，可勾選離線選項安裝套件附帶的版本。
 
