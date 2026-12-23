@@ -6,6 +6,7 @@
 https://github.com/kevinnie2003/LOMAssistant
 
 此MOD功能說明影片
+https://youtu.be/a_KOXcChY2Q
 
 若MOD出現異常，歡迎聯絡我
 Line ID: kafig
