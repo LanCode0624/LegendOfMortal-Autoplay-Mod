@@ -3,13 +3,17 @@
 這是活俠傳的非官方模組，主要功能是自動播放優化和讓玩家體驗一周目困難模式
 
 若你需要的是存檔優化、修改器等，我會更推薦咖啡伴侶，此MOD與咖啡伴侶相容
+
 https://github.com/kevinnie2003/LOMAssistant
 
 此MOD功能說明影片
+
 https://youtu.be/a_KOXcChY2Q
 
 若MOD出現異常，歡迎聯絡我
+
 Line ID: kafig
+
 Discord ID: eustia_
 
 ## 安裝及更新
